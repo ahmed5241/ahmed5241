@@ -35,5 +35,5 @@ Analyzed sales data to discover trends, best-selling products, and customer beha
 ---
 
 ## 📫 Connect With Me
-- LinkedIn: (in/ahmed-henedy-363b14309)
+- LinkedIn: (www.linkedin.com/in/ahmed-henedy-363b14309)
 
