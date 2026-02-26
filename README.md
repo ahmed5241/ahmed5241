@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Ahmed 👋
 
-<!--
-**ahmed5241/ahmed5241** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Aspiring Data Analyst passionate about turning data into insights.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 About Me
+- 📊 Learning Data Analysis using Python
+- 🐍 Skilled in Pandas & Data Cleaning
+- 📈 Creating real-world data projects
+ 
+---
+
+## 🛠️ Tools & Skills
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Exploratory Data Analysis (EDA)
+- Data Visualization
+
+---
+
+## 📊 Featured Project
+🔹 Sales Data Analysis  
+Analyzed sales data to discover trends, best-selling products, and customer behavior.
+
+---
+
+## 📚 Currently Learning
+- SQL
+- Power BI
+- Advanced Data Analysis
+
+---
+
+## 📫 Connect With Me
+- LinkedIn: (Add your link here soon)
+
