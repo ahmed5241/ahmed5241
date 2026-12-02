@@ -1,39 +1,20 @@
-# Hi, I'm Ahmed 👋
+# Hi, I'm Ahmed
 
-🎯 Aspiring Data Analyst passionate about turning data into insights.
+Junior Data Analyst, 2026 Commerce (Accounting) graduate from Damietta University.
 
----
+## What I do
+I clean data, analyze it, and build dashboards that show clear business results.
 
-## 🧠 About Me
-- 📊 Learning Data Analysis using Python
-- 🐍 Skilled in Pandas & Data Cleaning
-- 📈 Creating real-world data projects
- 
----
+## Tools
+Excel, SQL, Python (Pandas, NumPy, Matplotlib), Power BI, DAX, Power Query
 
-## 🛠️ Tools & Skills
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Exploratory Data Analysis (EDA)
-- Data Visualization
+## Projects
+- [Sales_Analysis](https://github.com/ahmed5241/Sales_Analysis): Python EDA and Power BI dashboards on retail sales
+- [Retail-Sales-Dashboard](https://github.com/ahmed5241/Retail-Sales-Dashboard): Power BI dashboard with DAX and a Python EDA notebook
+- [Supply-Chain-Data-Analysis](https://github.com/ahmed5241/Supply-Chain-Data-Analysis): sales, supplier, shipping and inventory analysis in Python
+- [ecommerce-sales-analysis](https://github.com/ahmed5241/ecommerce-sales-analysis): Python EDA on e-commerce sales
 
----
-
-## 📊 Featured Project
-🔹 Sales Data Analysis  
-Analyzed sales data to discover trends, best-selling products, and customer behavior.
-
----
-
-## 📚 Currently Learning
-- SQL
-- Power BI
-- Advanced Data Analysis
-
----
-
-## 📫 Connect With Me
-- LinkedIn: (www.linkedin.com/in/ahmed-henedy-363b14309)
-
+## Contact
+- LinkedIn: https://www.linkedin.com/in/ahmed-henedy-363b14309
+- Email: ahmedhenedy5246@gmail.com
+- Phone: 01066098734
